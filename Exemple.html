@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Une calculatrice simple en HTML , CSS et JS">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <title>Calculatrice</title>
+  
+</head>
+<body>
+  <div class="container"> 
+    <div class="calculatrice-box">
+      <h2><i class="fa-solid fa-calculator"></i> CALCULATRICE :</h2>
+      <form onsubmit="return false;">
+        <input type="text" id="number1" name="number1" placeholder="Entrer nombre 1"><br>
+
+        <button onclick="calculer('+')">+</button>
+        <button onclick="calculer('-')">-</button>
+        <button onclick="calculer('*')">*</button>
+        <button onclick="calculer('/')">/</button>
+        <button onclick="calculer('%')">%</button>
+        <button onclick="calculer('**')">**</button><br>
+
+        <input type="text" id="number2" name="number2" placeholder="Entrer nombre 2"><br>
+        <label id="egale">=</label><br>
+        <input type="text" name="resultat" id="resultat" placeholder="Résultat"><br>
+        <input type="button" onclick="supprimer()" value="Réinitialiser">
+      </form>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
